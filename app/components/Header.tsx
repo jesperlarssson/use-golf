@@ -10,6 +10,7 @@ const navigation = [
   { href: "/foretag", label: "Företag & event" },
   { href: "/hander-hos-oss", label: "Händer hos oss" },
   { href: "/mat-och-dryck", label: "Mat & dryck" },
+  { href: "/customclubs", label: "CustomClubs" },
   { href: "/om", label: "Om USE" },
 ];
 
