@@ -10,10 +10,10 @@ export const metadata = pageMetadata({
 type MenuItem = { name: string; price: number; serving?: string };
 
 const pizzas: MenuItem[] = [
-  { name: "Margherita", price: 120 },
-  { name: "Prosciutto", price: 130 },
-  { name: "Diablo", price: 135 },
-  { name: "Pepperoni", price: 135 },
+  { name: "Margherita", price: 130 },
+  { name: "Kebabpizza", price: 150 },
+  { name: "Diablo", price: 145 },
+  { name: "Pepperoni", price: 145 },
 ];
 
 const bar: { title: string; items: MenuItem[] }[] = [
